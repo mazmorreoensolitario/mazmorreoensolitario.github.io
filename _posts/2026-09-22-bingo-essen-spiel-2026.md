@@ -184,7 +184,7 @@ Estos son los **juegos en solitario que más me interesan de la SPIEL**, os
          de <strong>Randy Flynn</strong>, y publicado por
          <strong>Flatout Games</strong> (próximamente por <strong>Delirium
     Games</strong> en España), es una reimplementación del <b>Cascadia</b>
-    original en el que las losetas de hábitat pasan a tener dos hexágonos, se
+    original en el que las losetas de hábitat ahora representan dos hexágonos, se
     pueden aplicar losetas de hábitat y las condiciones de
     puntuación dependen de: los lagos alpinos, las cartas de hábitat y las
     cartas de entorno; entre otros cambios en las reglas del juego.</p> 

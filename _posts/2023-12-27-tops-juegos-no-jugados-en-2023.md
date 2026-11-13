@@ -3,7 +3,7 @@ layout: post
 title: "Top 1̶0̶ 7 de juegos del 2023 que no he podido jugar"
 date: 2023-12-27
 categories: [Listas]
-tags: [Tops, Traces of War, Great Western Trail, Revive, Adventure Tactics, Maglev Metro, Next Station, Akropolis]
+tags: [Tops, VUCA Simulations, Traces of War, Great Western Trail, Revive, Adventure Tactics, Maglev Metro, Next Station, Akropolis]
 imghtml: https://live.staticflickr.com/65535/53422049327_8cd9770997_b.jpg
 post_desc: "Aquí llega la tradicional lista de juegos que han salido este año y 
 que me he quedado sin poder jugar"
