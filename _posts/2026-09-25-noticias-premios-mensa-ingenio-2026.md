@@ -112,6 +112,8 @@ solitario.
     </div>
     <div class="col-md-9">
         <h4>Orloj: The Prague Astronomical Clock</h4>
+        <div class="alert alert-warning" role="alert">
+        <strong>Mejor juego nacional</strong></div>
          <p><strong><a
     href="https://boardgamegeek.com/boardgame/429405">Orloj: The Prague Astronomical Clock</a></strong>
 de Abraham Sanchez Hermida, Paloma J. Pascual y publicado por <strong>Perro
@@ -138,12 +140,13 @@ de Abraham Sanchez Hermida, Paloma J. Pascual y publicado por <strong>Perro
 
 ## Juego Importado
 
-
 En esta categoría también han sido nominados **Código 5**, **Landmarks** y
 **Take Time** pero no tienen modo en solitario. Para **Take Time** tenéis una
 variante en [solitario no
 oficial](https://boardgamegeek.com/thread/3667921/2026-solomode-solo-mode-the-blind-watchmaker)
 en BGG. 
+
+**Take Time** ha sido el ganador en esta sección.
 
 <div class="row">
     <div class="col-md-3">
@@ -173,8 +176,8 @@ de Jamey Stegmaier y publicado por <strong>Stonemaier Games</strong>
 
 ## Cierre
 
-Me reservo esta sección para hablar de los resultados finales, que se esperan
-para el **27 de noviembre**. 
+Enhorabuena a los ganadores, **Orloj** en la sección de Juego Nacional, y
+**Take Time** en la sección de Juego Importado.
 
 <hr>
 
