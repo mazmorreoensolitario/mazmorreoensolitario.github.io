@@ -163,7 +163,7 @@ Al final de la partida, si consigues terminar con 50$ o más, habrás ganado.
 
 Otro juego que no es una novedad y que es uno de mis mejores recursos cuando
 quiero jugar a algún juego de mesa, pero es tarde y hay mucho cansancio encima
-es este **Factory Funner**; que acudió al rescate en uno de estas tardes de
+es este **Factory Funner**; que acudió al rescate en una de estas tardes de
 noviembre. Tenía semejante cansancio encima que tardé tres partidas en
 conseguir la puntuación mínima requerida para ganar en el tablero de dificultad
 más fácil. Y lo dejé ahí en vez de pasar al siguiente tablero en dificultad
@@ -210,7 +210,7 @@ juego muy justo de acciones, de optimizar tus jugadas, y luego tiene cierta
 parte de ensalada de puntos porque, aunque temáticamente quieres ir cumpliendo
 con los contratos que tienes en el aserradero, te dan muchos puntos por otras
 cosas, y hay multiplicadores por ahí y todo; esa última parte se me da bastante
-mal porque de momento en estas dos partidas e ido a "por los puntos temáticos",
+mal porque de momento en estas dos partidas he ido a "por los puntos temáticos",
 que son los contratos. El tema a mí también me gusta mucho, y creo que el
 diseño gráfico y las ilustraciones están genial, me gusta mucho el estilo de
 [Michal
@@ -230,9 +230,9 @@ ronda. Por otro lado, el modo en solitario es confuso. No me había quedado
 claro cómo era la estructura de la ronda del bot, que roba una carta y luego
 ejecuta ciertas acciones. Yo había entendido que robaba X cartas y ejecutaba
 *de cada carta* todas las acciones posibles. Así que el bot era extremadamente
-productivo en sus turnos. Resulta que roba X cartas y ejecuta una acción, la
-primera que pueda. Esto que parece tan obvio no está nada claro en el
-reglamento. 
+productivo en sus turnos. Resulta que roba X cartas y ejecuta una acción de
+cada carta, la primera que pueda. Esto que parece tan obvio no está nada claro
+en el reglamento. 
  
 Así que, el reglamento regular, pero sin llegar a ser malo-malo. Mi sensación
 es que han dado prioridad a que la maquetación quedase bonita y han sacrificado
@@ -304,8 +304,8 @@ mal. Pero los objetivos de partida son complicados. Y son dos. Es un juego que
 me está generando un estrés y tensión que no esperaba. Yo lo había metido
 dentro del saco de los "relax" y no.
 
-No creo que esto sea un problema para nada, te hace pensar y es divertido, pero
-es un cambio de paradigma. 
+No creo que esto sea un problema para nada, **Kalypso** te hace pensar y es
+divertido, pero es un cambio de paradigma. 
 
 ### Satchel Quest
 <p><i>1 partida</i></p>
