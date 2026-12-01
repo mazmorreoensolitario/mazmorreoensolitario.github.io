@@ -205,7 +205,7 @@ todas las acciones que tomas son divertidas y no me he enterado de que
 realmente hay una mecánica de colocación de trabajadores. Creo que es porque
 los peones/trabajadores no se recuperan y se quedan en el tablero; además,
 realmente lo que tienes que gestionar son los puntos de acción que cuesta tomar 
-cada acción, no el si la acción está bloqueada por otro trabajador y tal. Es un
+cada acción, no si la acción está bloqueada por otro trabajador y tal. Es un
 juego muy justo de acciones, de optimizar tus jugadas, y luego tiene cierta
 parte de ensalada de puntos porque, aunque temáticamente quieres ir cumpliendo
 con los contratos que tienes en el aserradero, te dan muchos puntos por otras
