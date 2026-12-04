@@ -104,14 +104,14 @@
       {% endfor %}
     </div>
     <div class="image-container">
-      {% assign target-posts = site.posts | where: "url","/2021/01/09/rol-10-juegos-aventuras-para-2021/" %}       {% for post in target-posts %}
+      {% assign target-posts = site.posts | where: "url","/2026/12/01/partidas-noviembre-26/" %}       {% for post in target-posts %}
 
       <a href="{{site.url}}{{post.url}}"><img class="crop-sidebar" src="{{post.imghtml}}">
       <div class="text-block"><h5>{{post.title | truncate: 40}}</h5></div></a>
       {% endfor %}
     </div>
     <div class="image-container">
-      {% assign target-posts = site.posts | where: "url","/2026/12/01/partidas-noviembre-26/" %}       {% for post in target-posts %}
+      {% assign target-posts = site.posts | where: "url","/2021/01/09/rol-10-juegos-aventuras-para-2021/" %}       {% for post in target-posts %}
 
       <a href="{{site.url}}{{post.url}}"><img class="crop-sidebar" src="{{post.imghtml}}">
       <div class="text-block"><h5>{{post.title | truncate: 40}}</h5></div></a>
@@ -133,7 +133,6 @@
       {% if tag[0] == "Print & play"
       or tag[0] == "El mes en juegos"
       or tag[0] == "Horizons of Spirit Island"
-      or tag[0] == "Bear Trap: The Soviet-Afghan War"
       or tag[0] == "Revenge of the Seven Dwarfs"
       or tag[0] == "Burning Banners"
       or tag[0] == "Queen Alice"
@@ -144,31 +143,31 @@
       or tag[0] == "Nucleum"
       or tag[0] == "Spire's End"
       or tag[0] == "YRO"
-      or tag[0] == "-60°"
       or tag[0] == "ASHES: Blackout Protocol"
       or tag[0] == "Cloudspire"
+      or tag[0] == "Dawn of the Zeds"
+      or tag[0] == "Five Parsecs From Home"
       or tag[0] == "Four Against Darkness"
+      or tag[0] == "Legacy of Dragonholt"
       or tag[0] == "Libros"
       or tag[0] == "Mini Rogue"
       or tag[0] == "Multi-Man Publishing"
       or tag[0] == "Nevsky: Teutons and Rus in Collision"
       or tag[0] == "Reforest"
       or tag[0] == "UBOOT: The Board Game"
+      or tag[0] == "-60°"
       or tag[0] == "Aleph Null"
       or tag[0] == "Arkham Horror"
+      or tag[0] == "Cascadia"
       or tag[0] == "Charles S. Roberts Awards"
-      or tag[0] == "Dawn of the Zeds"
       or tag[0] == "El muro de Adriano"
-      or tag[0] == "Essen SPIEL"
       or tag[0] == "Expansiópolis"
       or tag[0] == "Fields of Fire"
-      or tag[0] == "Five Parsecs From Home"
       or tag[0] == "Gaia Project"
       or tag[0] == "Golden Geek"
       or tag[0] == "Halls of Hegra"
       or tag[0] == "High Frontier 4 All"
       or tag[0] == "Kalypso"
-      or tag[0] == "Legacy of Dragonholt"
       or tag[0] == "Mage Knight"
       or tag[0] == "Marvel Champions: The Card Game"
       or tag[0] == "Monstruo Final"
@@ -188,8 +187,9 @@
       or tag[0] == "Trailblazers"
       or tag[0] == "Undaunted"
       or tag[0] == "Wormholes"
-      or tag[0] == "Mazing"
-      or tag[0] == "Desolate"
+      or tag[0] == "Kingdom Come: Deliverance"
+      or tag[0] == "Carl von Linné"
+      or tag[0] == "Gaudí"
       or tag[0] == "La venganza de los Siete Enanos" %}
 <span class="label label-danger"><strong>#<a class="tag-color"
         href="/etiqueta/{{tag[0] | slugify: "latin"}}">{{tag[0]}}</a></strong></span> 
