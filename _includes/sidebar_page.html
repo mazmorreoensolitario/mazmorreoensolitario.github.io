@@ -104,14 +104,14 @@
       {% endfor %}
     </div>
     <div class="image-container">
-      {% assign target-posts = site.posts | where: "url","/2021/01/06/analisis-spires-end/" %}       {% for post in target-posts %}
+      {% assign target-posts = site.posts | where: "url","/2026/12/02/off-topic-libros-2026/" %}       {% for post in target-posts %}
 
       <a href="{{site.url}}{{post.url}}"><img class="crop-sidebar" src="{{post.imghtml}}">
       <div class="text-block"><h5>{{post.title | truncate: 40}}</h5></div></a>
       {% endfor %}
     </div>
     <div class="image-container">
-      {% assign target-posts = site.posts | where: "url","/2026/12/02/off-topic-libros-2026/" %}       {% for post in target-posts %}
+      {% assign target-posts = site.posts | where: "url","/2021/01/06/analisis-spires-end/" %}       {% for post in target-posts %}
 
       <a href="{{site.url}}{{post.url}}"><img class="crop-sidebar" src="{{post.imghtml}}">
       <div class="text-block"><h5>{{post.title | truncate: 40}}</h5></div></a>
@@ -133,11 +133,11 @@
       {% if tag[0] == "Print & play"
       or tag[0] == "El mes en juegos"
       or tag[0] == "Horizons of Spirit Island"
-      or tag[0] == "Revenge of the Seven Dwarfs"
       or tag[0] == "Burning Banners"
       or tag[0] == "Libros"
       or tag[0] == "MicroMacro: Crime City"
       or tag[0] == "Queen Alice"
+      or tag[0] == "Revenge of the Seven Dwarfs"
       or tag[0] == "Spire's End"
       or tag[0] == "9 Card Game Print & Play Design Contest"
       or tag[0] == "Dungeoneering"
@@ -145,7 +145,6 @@
       or tag[0] == "Nucleum"
       or tag[0] == "YRO"
       or tag[0] == "-60°"
-      or tag[0] == "ASHES: Blackout Protocol"
       or tag[0] == "Charles S. Roberts Awards"
       or tag[0] == "Cloudspire"
       or tag[0] == "Dawn of the Zeds"
@@ -161,8 +160,10 @@
       or tag[0] == "Wormholes"
       or tag[0] == "Aleph Null"
       or tag[0] == "Arkham Horror"
+      or tag[0] == "ASHES: Blackout Protocol"
       or tag[0] == "Cascadia"
       or tag[0] == "Cthulhu: Death May Die"
+      or tag[0] == "Curious Cargo"
       or tag[0] == "El muro de Adriano"
       or tag[0] == "Expansiópolis"
       or tag[0] == "Fields of Fire"
@@ -180,7 +181,6 @@
       or tag[0] == "Praga Caput Regni"
       or tag[0] == "Riftforce"
       or tag[0] == "Seekers Beyond The Shroud"
-      or tag[0] == "Spiel des Jahres"
       or tag[0] == "Spirit Island"
       or tag[0] == "Sprawlopolis"
       or tag[0] == "Tainted Grail"
