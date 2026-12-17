@@ -55,13 +55,6 @@
     <h4>Lo más leído</h4>
     <div id="most-read"></div>
     <div class="image-container">
-      {% assign target-posts = site.posts | where: "url","/2026/11/12/tops-lo-esperado-para-2027/" %}       {% for post in target-posts %}
-
-      <a href="{{site.url}}{{post.url}}"><img class="crop-sidebar" src="{{post.imghtml}}">
-      <div class="text-block"><h5>{{post.title | truncate: 40}}</h5></div></a>
-      {% endfor %}
-    </div>
-    <div class="image-container">
       {% assign target-posts = site.posts | where: "url","/2026/11/22/top-200-1pg-solitario-26/" %}       {% for post in target-posts %}
 
       <a href="{{site.url}}{{post.url}}"><img class="crop-sidebar" src="{{post.imghtml}}">
@@ -76,14 +69,14 @@
       {% endfor %}
     </div>
     <div class="image-container">
-      {% assign target-posts = site.posts | where: "url","/2020/01/09/rol-10-juegos-aventuras-para-2020/" %}       {% for post in target-posts %}
+      {% assign target-posts = site.posts | where: "url","/2026/11/12/tops-lo-esperado-para-2027/" %}       {% for post in target-posts %}
 
       <a href="{{site.url}}{{post.url}}"><img class="crop-sidebar" src="{{post.imghtml}}">
       <div class="text-block"><h5>{{post.title | truncate: 40}}</h5></div></a>
       {% endfor %}
     </div>
     <div class="image-container">
-      {% assign target-posts = site.posts | where: "url","/2026/11/26/top-200-1pg-solitario-26-estadisticas/" %}       {% for post in target-posts %}
+      {% assign target-posts = site.posts | where: "url","/2020/01/09/rol-10-juegos-aventuras-para-2020/" %}       {% for post in target-posts %}
 
       <a href="{{site.url}}{{post.url}}"><img class="crop-sidebar" src="{{post.imghtml}}">
       <div class="text-block"><h5>{{post.title | truncate: 40}}</h5></div></a>
@@ -97,7 +90,7 @@
       {% endfor %}
     </div>
     <div class="image-container">
-      {% assign target-posts = site.posts | where: "url","/2026/11/02/partidas-octubre-26/" %}       {% for post in target-posts %}
+      {% assign target-posts = site.posts | where: "url","/2026/11/26/top-200-1pg-solitario-26-estadisticas/" %}       {% for post in target-posts %}
 
       <a href="{{site.url}}{{post.url}}"><img class="crop-sidebar" src="{{post.imghtml}}">
       <div class="text-block"><h5>{{post.title | truncate: 40}}</h5></div></a>
@@ -111,14 +104,21 @@
       {% endfor %}
     </div>
     <div class="image-container">
-      {% assign target-posts = site.posts | where: "url","/2021/01/06/analisis-spires-end/" %}       {% for post in target-posts %}
+      {% assign target-posts = site.posts | where: "url","/2020/12/09/listas-5-juegos-de-batallitas-o-gueras/" %}       {% for post in target-posts %}
 
       <a href="{{site.url}}{{post.url}}"><img class="crop-sidebar" src="{{post.imghtml}}">
       <div class="text-block"><h5>{{post.title | truncate: 40}}</h5></div></a>
       {% endfor %}
     </div>
     <div class="image-container">
-      {% assign target-posts = site.posts | where: "url","/2021/01/09/rol-10-juegos-aventuras-para-2021/" %}       {% for post in target-posts %}
+      {% assign target-posts = site.posts | where: "url","/2021/05/16/listas-5-juegos-del-espacio/" %}       {% for post in target-posts %}
+
+      <a href="{{site.url}}{{post.url}}"><img class="crop-sidebar" src="{{post.imghtml}}">
+      <div class="text-block"><h5>{{post.title | truncate: 40}}</h5></div></a>
+      {% endfor %}
+    </div>
+    <div class="image-container">
+      {% assign target-posts = site.posts | where: "url","/2021/01/06/analisis-spires-end/" %}       {% for post in target-posts %}
 
       <a href="{{site.url}}{{post.url}}"><img class="crop-sidebar" src="{{post.imghtml}}">
       <div class="text-block"><h5>{{post.title | truncate: 40}}</h5></div></a>
@@ -132,64 +132,64 @@
       {% for tag in site.tags %}
       {% if tag[0] == "Print & play"
       or tag[0] == "El mes en juegos"
-      or tag[0] == "Horizons of Spirit Island"
-      or tag[0] == "Burning Banners"
-      or tag[0] == "Libros"
-      or tag[0] == "MicroMacro: Crime City"
-      or tag[0] == "Queen Alice"
-      or tag[0] == "Revenge of the Seven Dwarfs"
-      or tag[0] == "Spire's End"
-      or tag[0] == "9 Card Game Print & Play Design Contest"
-      or tag[0] == "Dungeoneering"
-      or tag[0] == "Greenwood"
-      or tag[0] == "Nucleum"
-      or tag[0] == "YRO"
       or tag[0] == "-60°"
-      or tag[0] == "Charles S. Roberts Awards"
-      or tag[0] == "Cloudspire"
+      or tag[0] == "Horizons of Spirit Island"
+      or tag[0] == "9 Card Game Print & Play Design Contest"
+      or tag[0] == "Four Against Darkness"
+      or tag[0] == "Libros"
+      or tag[0] == "Queen Alice"
+      or tag[0] == "Spire's End"
+      or tag[0] == "YRO"
+      or tag[0] == "Atiwa"
+      or tag[0] == "Burning Banners"
+      or tag[0] == "Corrosion"
       or tag[0] == "Dawn of the Zeds"
       or tag[0] == "Five Parsecs From Home"
-      or tag[0] == "Four Against Darkness"
+      or tag[0] == "Greenwood"
       or tag[0] == "Legacy of Dragonholt"
+      or tag[0] == "MicroMacro: Crime City"
       or tag[0] == "Mini Rogue"
-      or tag[0] == "Monstruo Final"
-      or tag[0] == "Multi-Man Publishing"
-      or tag[0] == "Nevsky: Teutons and Rus in Collision"
+      or tag[0] == "Pandemic"
       or tag[0] == "Reforest"
-      or tag[0] == "Undaunted"
+      or tag[0] == "Tramways"
       or tag[0] == "Wormholes"
       or tag[0] == "Aleph Null"
-      or tag[0] == "Arkham Horror"
       or tag[0] == "ASHES: Blackout Protocol"
-      or tag[0] == "Cascadia"
-      or tag[0] == "Cthulhu: Death May Die"
-      or tag[0] == "Curious Cargo"
-      or tag[0] == "El muro de Adriano"
-      or tag[0] == "Expansiópolis"
-      or tag[0] == "Fields of Fire"
-      or tag[0] == "Gaia Project"
-      or tag[0] == "Golden Geek"
+      or tag[0] == "Charles S. Roberts Awards"
+      or tag[0] == "Death In Space"
+      or tag[0] == "Desolate"
+      or tag[0] == "Dorfromantik"
+      or tag[0] == "Dungeoneering"
+      or tag[0] == "Essen SPIEL"
+      or tag[0] == "Five Leagues From The Borderlands"
+      or tag[0] == "FUSE"
+      or tag[0] == "Great Western Trail"
       or tag[0] == "Halls of Hegra"
       or tag[0] == "High Frontier 4 All"
+      or tag[0] == "Infranqueable"
       or tag[0] == "Kalypso"
       or tag[0] == "La Isla Prohibida"
       or tag[0] == "Mage Knight"
       or tag[0] == "Marvel Champions: The Card Game"
-      or tag[0] == "OSR"
+      or tag[0] == "Monstruo Final"
+      or tag[0] == "Multi-Man Publishing"
       or tag[0] == "Pathfinder Adventure Card Game: Mummy's Mask"
-      or tag[0] == "Pathfinder Adventure Card Game"
+      or tag[0] == "Pocket Mars"
       or tag[0] == "Praga Caput Regni"
-      or tag[0] == "Riftforce"
-      or tag[0] == "Seekers Beyond The Shroud"
-      or tag[0] == "Spirit Island"
-      or tag[0] == "Sprawlopolis"
+      or tag[0] == "Reinos de Papel"
+      or tag[0] == "Revenge of the Seven Dwarfs"
       or tag[0] == "Tainted Grail"
-      or tag[0] == "The 7th Continent"
-      or tag[0] == "The Adventures of Robin Hood"
+      or tag[0] == "Terraforming Mars"
+      or tag[0] == "The Gallerist"
       or tag[0] == "Timespan"
+      or tag[0] == "Tiny Towns"
+      or tag[0] == "Tranvías"
+      or tag[0] == "Unsurmountable"
       or tag[0] == "Trailblazers"
-      or tag[0] == "UBOOT: The Board Game"
-      or tag[0] == "Undaunted 2200: Callisto"
+      or tag[0] == "Gaudí"
+      or tag[0] == "Santuario"
+      or tag[0] == "Mazing"
+      or tag[0] == "Kingdom Come: Deliverance"
       or tag[0] == "La venganza de los Siete Enanos" %}
 <span class="label label-danger"><strong>#<a class="tag-color"
         href="/etiqueta/{{tag[0] | slugify: "latin"}}">{{tag[0]}}</a></strong></span> 
