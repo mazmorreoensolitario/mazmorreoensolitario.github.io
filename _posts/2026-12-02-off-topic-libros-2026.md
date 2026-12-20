@@ -639,6 +639,26 @@ Como puedo comparar serie y libro, os comento que este primer libro se
 corresponde con la primera temporada, que ha sido bastante bien adaptada al
 libro. Muy recomendados ambos, libro y serie.
 
+<p align="center">
+<img height="500"
+src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1350000337i/15823478.jpg"></p>
+
+**—** **[Dead Lions](https://link.amazon/B084ogvgZ)**
+([Kindle](https://link.amazon/B084ogvgZ), [Casa del
+Libro](https://www.awin1.com/cread.php?awinmid=21491&awinaffid=1619098&ued=https%3A%2F%2Fwww.casadellibro.com%2Febook-dead-lions-ebook%2F9781473621947%2F14148997),
+en castellano [*"Leones 
+muertos"*](https://www.awin1.com/cread.php?awinmid=21491&awinaffid=1619098&ued=https%3A%2F%2Fwww.casadellibro.com%2Febook-leones-muertos-serie-slow-horses-2-ebook%2F9788418107726%2F11657439))
+de **Mick Herron**, editorial Soho Crime 2013. Terminado en diciembre de 2026.
+
+He seguido con el segundo libro de la serie [*Slough
+House*](https://www.goodreads.com/series/101326-slough-house), que confirmo que
+se corresponde con la segunda temporada de la serie de Slow Horses. Este libro
+también se ha seguido de forma bastante fiel.
+
+Poco más que contar, no he tenido sorpresas porque la serie es bastante fiel al
+libro, aún así es una lectura entretenida. Os sigo recomendando ambos formatos,
+serie y libros.
+
 ### Conclusiones y los mejores del año
 
 Me reservo esta sección para elegir mis favoritos antes de que termine el año.
